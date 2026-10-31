@@ -1,5 +1,5 @@
 # Ta Nguyen Anh Minh
-### AI Engineer Intern | Second-Year AI Engineering Student at FPT University
+### AI Engineer Intern | Third-Year AI Engineering Student at FPT University
 
 Vietnamese undergraduate student in Artificial Intelligence Engineering, specializing in **Machine Learning**, **Computer Vision**, and **Time Series Forecasting**. Eager to build end-to-end data pipelines, optimize predictive systems, and deploy production-ready AI solutions.
 
